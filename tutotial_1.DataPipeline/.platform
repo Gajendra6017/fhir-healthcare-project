@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "tutotial_1"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7f1a3d99-25b4-4c33-b397-f33e5fae29fb"
+  }
+}
