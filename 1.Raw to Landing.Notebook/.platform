@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "1.Raw to Landing"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "fa9b0e62-44f7-46b4-94d6-cb1b8f7c5d28"
+  }
+}
